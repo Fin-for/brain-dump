@@ -1,0 +1,5 @@
+{
+  "name": "brain-dump",
+  "owner": { "name": "Fin-for" },
+  "plugins": [{ "name": "brain-dump", "source": "./" }]
+}
